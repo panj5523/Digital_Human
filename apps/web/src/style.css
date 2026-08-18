@@ -1,0 +1,89 @@
+:root {
+  color: #f7f3eb;
+  background: #08131c;
+  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --echo-bg: #08131c;
+  --echo-surface: #111d27;
+  --echo-surface-soft: rgba(255, 255, 255, 0.07);
+  --echo-amber: #ff8a4c;
+  --echo-mint: #58d6c7;
+  --echo-text: #f7f3eb;
+  --echo-muted: #93a1ad;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(255, 138, 76, 0.14),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 10% 60%,
+      rgba(88, 214, 199, 0.08),
+      transparent 26%
+    ),
+    var(--echo-bg);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.page {
+  width: min(100%, 520px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 24px 20px 96px;
+}
+
+.page-title {
+  margin: 0 0 6px;
+  font-family: "Noto Serif SC", "STSong", serif;
+  font-size: 30px;
+  letter-spacing: -0.02em;
+}
+
+.page-subtitle {
+  margin: 0 0 24px;
+  color: var(--echo-muted);
+  line-height: 1.6;
+}
+
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 22px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.035)
+  );
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(20px);
+}
+
+.primary-button {
+  width: 100%;
+  min-height: 52px;
+  border: 0;
+  border-radius: 16px;
+  color: #27140b;
+  font-weight: 700;
+  background: linear-gradient(110deg, #ff7b36, #ffad72);
+}

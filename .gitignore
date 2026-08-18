@@ -1,0 +1,38 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+apps/api/prisma/*.db
+tmp/
+
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary spreadsheet artifacts
+/.spreadsheet-build-xuedaiba/
+
+# Distillation and training data
+/distill_xuedaiba/
+/training/
+/outputs/
+/output/
+
+# Local skill development files
+/skills/
+
+# Dataset preparation scripts
+/export_xuedaiba_v2_dataset.py
+/prepare_xuedaiba_dataset.py
+/prepare_xuedaiba_multiturn.py
+/prepare_xuedaiba_v3_dataset.py

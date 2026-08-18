@@ -1,0 +1,9 @@
+[Unit]
+Description=Renew the panj.pw TLS certificate
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/digital-human-certbot/bin/certbot renew --quiet
+ExecStartPost=/usr/bin/systemctl reload nginx
